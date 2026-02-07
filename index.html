@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Something for You</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Background Music -->
+  <audio id="bg-music" src="audio/ambient.mp3" loop></audio>
+
+  <!-- SECTION 0: Desktop Gate -->
+  <div id="desktop-gate" class="section">
+    <h1>This experience deserves a bigger screen 💻</h1>
+    <p>Please open this on a laptop.</p>
+    <button id="start-btn">Start</button>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="hidden">
+
+    <!-- SECTION 1: Intro -->
+    <section id="section-1">
+      <h1 id="line1"></h1>
+      <p id="line2"></p>
+      <p id="line3"></p>
+
+      <button id="listen-btn" class="hidden">
+        I’m listening
+      </button>
+    </section>
+
+    <!-- SECTION 2: Quiz -->
+    <section id="section-2" class="hidden">
+      <div id="quiz-box">
+
+        <p id="question"></p>
+
+        <div class="options">
+          <button class="option-btn"></button>
+          <button class="option-btn"></button>
+          <button class="option-btn"></button>
+        </div>
+
+        <p id="feedback"></p>
+
+        <!-- ✅ REQUIRED for system messages -->
+        <p id="system-msg" class="hidden"></p>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: Fake System -->
+<section id="section-3" class="hidden">
+    <p id="system-line"></p>
+    <button id="proceed-btn" class="hidden">Proceed</button>
+  </section>
+<!-- MINI GAME -->
+<section id="mini-game-section" class="hidden">
+    <h2>Unlock the heart ❤️</h2>
+    <p id="mini-instruction">Click all 3 hearts slowly</p>
+  
+    <div id="hearts-container">
+      <span class="mini-heart">❤️</span>
+      <span class="mini-heart">❤️</span>
+      <span class="mini-heart">❤️</span>
+    </div>
+  
+    <p id="mini-feedback"></p>
+  </section>
+  
+  <!-- SECTION 4: Final Question -->
+    <section id="final-question-section" class="hidden">
+
+    <h1 id="final-question">Will you be my Valentine? 💖</h1>
+  
+    <div class="final-buttons">
+      <button id="yes-btn">YES ❤️</button>
+      <button id="no-btn">NO</button>
+    </div>
+  
+    <p id="final-message" class="hidden">
+      Thank you for choosing me your valentine.<br>
+      I love you!!
+    </p>
+  </section>
+  
+  
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
